@@ -2,9 +2,7 @@ En JavaScript existen varios tipos de bucles (o loops) que se utilizan para repe
 
 Existe la posibilidad de cometer un error creando el bucle y se convierta en un bucle infinito (una situación donde el programa se queda eternamente en bucle y nunca termina). Para evitarlo, siempre se debe comprobar que existe un ```incremento``` (o ``decremento```) y que en algún momento la condición va a ser falsa y se podrá salir del bucle.
 
-![alt](https://github.com/vegajud/checkpoint_8/tree/main/images/1_loop.png)
-
-![loop](images/1_loop.png)
+![loop](https://github.com/vegajud/checkpoint_8/blob/main/images/1_loop.png)
 [Fuente:LenguajeJS](https://lenguajejs.com/fundamentos/bucles-e-iteraciones/que-son/)
 
 Se pueden clasificar principalmente en bucles clásicos y bucles modernos para iterar colecciones.
